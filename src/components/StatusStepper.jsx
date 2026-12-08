@@ -1,0 +1,3 @@
+import { Check } from 'lucide-react'
+import { ORDER_STATUSES } from '../context/AppContext'
+export default function StatusStepper({ status }) { const current = ORDER_STATUSES.indexOf(status); const visible = ORDER_STATUSES.filter((item) => item !== 'Diantar Ojek' || status === item || current >= 3); return <div className="stepper">{visible.map((item, index) => <div className={`step ${ORDER_STATUSES.indexOf(item) <= current ? 'done' : ''}`} key={item}><span>{ORDER_STATUSES.indexOf(item) <= current ? <Check size={13} /> : index + 1}</span><small>{item.replace('Pesanan ', '')}</small></div>)}</div> }

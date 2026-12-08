@@ -1,0 +1,2 @@
+import { Utensils } from 'lucide-react'
+export default function AuthShell({ title, subtitle, children }) { return <main className="auth-page"><div className="auth-brand"><span className="auth-logo"><Utensils size={24} /></span><strong>Sri <em>Saji</em></strong></div><div className="auth-card"><p className="eyebrow">Platform makanan UNSRI</p><h1>{title}</h1><p>{subtitle}</p>{children}</div></main> }
